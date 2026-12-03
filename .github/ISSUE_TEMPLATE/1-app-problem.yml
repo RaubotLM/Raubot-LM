@@ -1,0 +1,64 @@
+name: Program problem / 程式問題
+description: Something in the Raubot LM app, web page, API or command line does not work. 程式、介面、API 或命令列有問題。
+title: "[App] "
+labels: ["app"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is community support: replies are not guaranteed. Issues are public, so remove names, addresses, keys and private text before posting.
+        這裡是社群支援，不保證回覆時間。內容是公開的，貼上前請刪掉姓名、位址、金鑰和私人內容。
+  - type: input
+    id: version
+    attributes:
+      label: Raubot LM version / 版本
+      placeholder: "0.4.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system / 作業系統
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux
+        - Linux (WSL)
+        - macOS (Apple Silicon)
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Graphics card and memory / 顯示卡與記憶體
+      placeholder: "RTX 5060 8 GB, RAM 32 GB"
+    validations:
+      required: true
+  - type: dropdown
+    id: setup
+    attributes:
+      label: Setup / 使用方式
+      options:
+        - One computer / 單機
+        - Cluster, problem on the controller / 叢集，主控端有問題
+        - Cluster, problem on a worker / 叢集，運算節點有問題
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do? / 做了什麼
+      description: Steps another person can follow. 讓別人照著做得出來的步驟。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect? / 實際結果和預期結果
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Messages or logs / 錯誤訊息或紀錄
+      description: Settings has a debug recording you can export. Read it before attaching. 設定頁可以匯出除錯紀錄，附上前請先自己看過。

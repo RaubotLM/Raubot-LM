@@ -1,0 +1,20 @@
+name: Question or suggestion / 詢問或建議
+description: How to do something, or something you would like to see. 想問怎麼做，或希望增加的功能。
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This tracker is community support: replies are not guaranteed. Issues are public.
+        這裡是社群支援，不保證回覆時間。內容是公開的。
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question or suggestion / 你的問題或建議
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What are you trying to do? / 你想完成什麼事

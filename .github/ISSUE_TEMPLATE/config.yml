@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem privately / 私下回報安全問題
+    url: https://github.com/RaubotLM/Raubot-LM/security/advisories/new
+    about: Please do not describe security problems in a public issue. 安全問題請不要開公開的 issue。
