@@ -8,6 +8,31 @@ Raubot LM runs AI models on your own computers: chat, images, video, speech and 
 
 This repository is where releases are published and where community questions are asked. Questions and problems about the program **and** the engines all go to [the issues of this repository](https://github.com/RaubotLM/Raubot-LM/issues/new/choose).
 
+### Features and roles by plan
+
+| Feature | Free | Team | Enterprise |
+|---|:---:|:---:|:---:|
+| Accounts, two-step verification, passkeys, personal API keys | ✓ | ✓ | ✓ |
+| Remote use (built-in HTTPS or reverse proxy) | ✓ | ✓ | ✓ |
+| Flow review: draft, submit, publish | ✓ | ✓ | ✓ |
+| Roles: Flow designer, Flow manager, Model manager | ✓ | ✓ | ✓ |
+| Roles: Operator, Account manager | — | ✓ | ✓ |
+| Individual permissions for each account | — | — | ✓ |
+| Cluster and sending engines to workers | ✓ | ✓ | ✓ |
+| Shared model storage (SMB / NFS) | — | ✓ | ✓ |
+| Model groups | — | — | ✓ |
+| Node load dashboard | — | — | ✓ |
+| AD / LDAP sign-in and role groups | — | — | ✓ |
+| Fully offline license activation | — | — | ✓ |
+
+- **Flow designer**: builds flow drafts, tests them and submits them for review.
+- **Flow manager**: also reviews, publishes and removes flows, and picks the flow chat uses.
+- **Model manager**: downloads, removes and configures models, and manages engines.
+- **Operator**: models, engines and the cluster.
+- **Account manager**: creates and manages non-administrator accounts, within their own permissions.
+
+Administrators can do everything. An account without a role can chat, generate and run published flows. The shared API key, AD / LDAP settings and program updates stay with administrators.
+
 ### Support and response times
 
 | Plan | Where to ask | First response |
@@ -32,6 +57,31 @@ If this page differs from the Traditional Chinese section, the Traditional Chine
 Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、語音和聽寫，一台或多台都可以。
 
 這個 repo 用來發布程式和回答社群問題。程式**和引擎**的問題都請到[這裡的 Issues](https://github.com/RaubotLM/Raubot-LM/issues/new/choose) 發問。
+
+### 各版本功能與角色
+
+| 功能 | Free | Team | Enterprise |
+|---|:---:|:---:|:---:|
+| 帳號、二步驟驗證、passkey、個人 API 金鑰 | ✓ | ✓ | ✓ |
+| 遠端使用（內建 HTTPS 或反向代理） | ✓ | ✓ | ✓ |
+| 流程審核：草稿、送審、發布 | ✓ | ✓ | ✓ |
+| 角色：流程設計者、流程管理者、模型管理員 | ✓ | ✓ | ✓ |
+| 角色：維運、帳號管理員 | — | ✓ | ✓ |
+| 每個帳號逐項勾選權限 | — | — | ✓ |
+| 叢集與派送引擎到運算節點 | ✓ | ✓ | ✓ |
+| 共用模型儲存（SMB／NFS） | — | ✓ | ✓ |
+| 模型群組 | — | — | ✓ |
+| 節點負載儀表板 | — | — | ✓ |
+| AD／LDAP 登入與角色群組 | — | — | ✓ |
+| 完全離線啟用授權 | — | — | ✓ |
+
+- **流程設計者**：做流程草稿、自己測試、送審。
+- **流程管理者**：另可審核、發布、刪除流程，並指定聊天使用的流程。
+- **模型管理員**：下載、刪除、設定模型，管理引擎。
+- **維運**：管理模型、引擎和叢集。
+- **帳號管理員**：建立和管理非管理者的帳號，範圍不超過自己的權限。
+
+管理者什麼都能做。沒有任何角色的帳號可以聊天、生成內容、執行已發布的流程。全域 API 金鑰、AD／LDAP 設定和程式更新只有管理者能動。
 
 ### 支援與回覆時間
 
