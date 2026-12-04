@@ -16,7 +16,8 @@ This repository is where releases are published and where community questions ar
 | Remote use (built-in HTTPS or reverse proxy) | ✓ | ✓ | ✓ |
 | Flow review: draft, submit, publish | ✓ | ✓ | ✓ |
 | Roles: Flow designer, Flow manager, Model manager | ✓ | ✓ | ✓ |
-| Roles: Operator, Account manager | — | ✓ | ✓ |
+| Encrypted audit records, including inputs and outputs | ✓ | ✓ | ✓ |
+| Roles: Operator, Account manager, Auditor | — | ✓ | ✓ |
 | Individual permissions for each account | — | — | ✓ |
 | Cluster and sending engines to workers | ✓ | ✓ | ✓ |
 | Shared model storage (SMB / NFS) | — | ✓ | ✓ |
@@ -30,6 +31,7 @@ This repository is where releases are published and where community questions ar
 - **Model manager**: downloads, removes and configures models, and manages engines.
 - **Operator**: models, engines and the cluster.
 - **Account manager**: creates and manages non-administrator accounts, within their own permissions.
+- **Auditor**: reads the records, including recorded content.
 
 Administrators can do everything. An account without a role can chat, generate and run published flows. The shared API key, AD / LDAP settings and program updates stay with administrators.
 
@@ -66,7 +68,8 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 | 遠端使用（內建 HTTPS 或反向代理） | ✓ | ✓ | ✓ |
 | 流程審核：草稿、送審、發布 | ✓ | ✓ | ✓ |
 | 角色：流程設計者、流程管理者、模型管理員 | ✓ | ✓ | ✓ |
-| 角色：維運、帳號管理員 | — | ✓ | ✓ |
+| 加密的稽核紀錄（含輸入和產出內容） | ✓ | ✓ | ✓ |
+| 角色：維運、帳號管理員、稽核 | — | ✓ | ✓ |
 | 每個帳號逐項勾選權限 | — | — | ✓ |
 | 叢集與派送引擎到運算節點 | ✓ | ✓ | ✓ |
 | 共用模型儲存（SMB／NFS） | — | ✓ | ✓ |
@@ -80,6 +83,7 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 - **模型管理員**：下載、刪除、設定模型，管理引擎。
 - **維運**：管理模型、引擎和叢集。
 - **帳號管理員**：建立和管理非管理者的帳號，範圍不超過自己的權限。
+- **稽核**：查看紀錄，包括內容紀錄。
 
 管理者什麼都能做。沒有任何角色的帳號可以聊天、生成內容、執行已發布的流程。全域 API 金鑰、AD／LDAP 設定和程式更新只有管理者能動。
 
