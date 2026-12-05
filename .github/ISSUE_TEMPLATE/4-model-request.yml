@@ -1,0 +1,53 @@
+name: Model support request / 模型支援需求
+description: A model on Hugging Face that Raubot LM cannot load yet. Raubot LM 還載入不了的 Hugging Face 模型。
+title: "[Model] "
+labels: ["engine"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This issue is public. Do not share any model you do not want other people to use.** Give a Hugging Face address only; do not attach or link model files from anywhere else. We consider models that anyone can obtain legally from Hugging Face. A request does not promise support.
+        **這是公開的內容。不想讓別人使用的模型，請不要提供。** 只填 Hugging Face 網址；不要附上模型檔，也不要貼其他地方的下載連結。我們只考慮任何人都能在 Hugging Face 合法取得的模型。提出需求不代表一定會支援。
+  - type: input
+    id: repo
+    attributes:
+      label: Hugging Face model page / 模型頁網址
+      placeholder: "https://huggingface.co/owner/model"
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: File format / 檔案格式
+      options:
+        - GGUF
+        - safetensors
+    validations:
+      required: true
+  - type: dropdown
+    id: use
+    attributes:
+      label: What is it for? / 用途
+      options:
+        - Chat or text / 聊天、文字
+        - Image or audio input / 看圖、聽聲音
+        - Images / 繪圖
+        - Video / 影片
+        - Speech synthesis / 語音合成
+        - Transcription / 聽寫
+    validations:
+      required: true
+  - type: textarea
+    id: message
+    attributes:
+      label: What happens now? / 目前的情況
+      description: The message Raubot LM shows, if any. Remove names, paths, keys and private text. 有訊息就貼上；請刪掉姓名、路徑、金鑰和私人內容。
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Please confirm / 請確認
+      options:
+        - label: The model page is public and I may legally obtain and use this model. 模型頁是公開的，我可以合法取得並使用這個模型。
+          required: true
+        - label: I understand this issue is public and I am not sharing a model I want to keep to myself. 我知道這個內容是公開的，沒有提供不想讓別人使用的模型。
+          required: true
