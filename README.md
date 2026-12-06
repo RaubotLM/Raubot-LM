@@ -15,6 +15,7 @@ This repository is where releases are published and where community questions ar
 | Accounts, two-step verification, passkeys, personal API keys | ✓ | ✓ | ✓ |
 | Remote use (built-in HTTPS or reverse proxy) | ✓ | ✓ | ✓ |
 | Flow review: draft, submit, publish | ✓ | ✓ | ✓ |
+| Voice cloning (off by default; each user must accept a statement) | — | ✓ | ✓ |
 | Roles: Flow designer, Flow manager, Model manager | ✓ | ✓ | ✓ |
 | Encrypted audit records, including inputs and outputs | ✓ | ✓ | ✓ |
 | Roles: Operator, Account manager, Auditor | — | ✓ | ✓ |
@@ -69,6 +70,7 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 | 帳號、二步驟驗證、passkey、個人 API 金鑰 | ✓ | ✓ | ✓ |
 | 遠端使用（內建 HTTPS 或反向代理） | ✓ | ✓ | ✓ |
 | 流程審核：草稿、送審、發布 | ✓ | ✓ | ✓ |
+| 語音複製（預設關閉，每位使用者需自行同意聲明） | — | ✓ | ✓ |
 | 角色：流程設計者、流程管理者、模型管理員 | ✓ | ✓ | ✓ |
 | 加密的稽核紀錄（含輸入和產出內容） | ✓ | ✓ | ✓ |
 | 角色：維運、帳號管理員、稽核 | — | ✓ | ✓ |
