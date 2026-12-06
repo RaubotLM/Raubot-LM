@@ -24,7 +24,9 @@ This repository is where releases are published and where community questions ar
 | Model groups | — | — | ✓ |
 | Node load dashboard | — | — | ✓ |
 | AD / LDAP sign-in and role groups | — | — | ✓ |
-| Fully offline license activation | — | — | ✓ |
+| Fully offline license activation³ | — | — | ✓ |
+
+³ The Free and Team editions renew a signed license pass over the internet from time to time; only an Enterprise offline license runs fully offline.
 
 - **Flow designer**: builds flow drafts, tests them and submits them for review.
 - **Flow manager**: also reviews, publishes and removes flows, and picks the flow chat uses.
@@ -76,7 +78,9 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 | 模型群組 | — | — | ✓ |
 | 節點負載儀表板 | — | — | ✓ |
 | AD／LDAP 登入與角色群組 | — | — | ✓ |
-| 完全離線啟用授權 | — | — | ✓ |
+| 完全離線啟用授權³ | — | — | ✓ |
+
+³ 免費版與 Team 版需要定期連網換發簽章授權通行證；只有 Enterprise 離線授權可以完全離線。
 
 - **流程設計者**：做流程草稿、自己測試、送審。
 - **流程管理者**：另可審核、發布、刪除流程，並指定聊天使用的流程。
