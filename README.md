@@ -12,7 +12,7 @@ This repository is where releases are published and where community questions ar
 
 | Feature | Free | Team | Enterprise |
 |---|:---:|:---:|:---:|
-| Accounts, two-step verification, passkeys, personal API keys | ✓ | ✓ | ✓ |
+| Accounts, two-step verification, passkeys, personal API tokens (tied to the account, revocable by administrators) | ✓ | ✓ | ✓ |
 | Remote use (built-in HTTPS or reverse proxy) | ✓ | ✓ | ✓ |
 | Flow review: draft, submit, publish | ✓ | ✓ | ✓ |
 | Voice cloning (off by default; each user must accept a statement) | — | ✓ | ✓ |
@@ -36,7 +36,7 @@ This repository is where releases are published and where community questions ar
 - **Account manager**: creates and manages non-administrator accounts, within their own permissions.
 - **Auditor**: reads the records, including recorded content.
 
-Administrators can do everything. An account without a role can chat, generate and run published flows. The shared API key, AD / LDAP settings and program updates stay with administrators.
+Administrators can do everything. An account without a role can chat, generate and run published flows. API access uses personal API tokens only, each tied to an account; administrators can revoke any user's token. AD / LDAP settings and program updates stay with administrators.
 
 ### Support and response times
 
@@ -67,7 +67,7 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 
 | 功能 | Free | Team | Enterprise |
 |---|:---:|:---:|:---:|
-| 帳號、二步驟驗證、passkey、個人 API 金鑰 | ✓ | ✓ | ✓ |
+| 帳號、二步驟驗證、passkey、個人 API token（綁定帳號，管理者可撤銷） | ✓ | ✓ | ✓ |
 | 遠端使用（內建 HTTPS 或反向代理） | ✓ | ✓ | ✓ |
 | 流程審核：草稿、送審、發布 | ✓ | ✓ | ✓ |
 | 語音複製（預設關閉，每位使用者需自行同意聲明） | — | ✓ | ✓ |
@@ -91,7 +91,7 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 - **帳號管理員**：建立和管理非管理者的帳號，範圍不超過自己的權限。
 - **稽核**：查看紀錄，包括內容紀錄。
 
-管理者什麼都能做。沒有任何角色的帳號可以聊天、生成內容、執行已發布的流程。全域 API 金鑰、AD／LDAP 設定和程式更新只有管理者能動。
+管理者什麼都能做。沒有任何角色的帳號可以聊天、生成內容、執行已發布的流程。API 一律使用個人 API token，每把綁定一個帳號，管理者可撤銷任何使用者的 token。AD／LDAP 設定和程式更新只有管理者能動。
 
 ### 支援與回覆時間
 
