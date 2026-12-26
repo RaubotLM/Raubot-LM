@@ -20,14 +20,18 @@ This repository is where releases are published and where community questions ar
 Installers are not available for download yet. Once they are:
 
 1. Download the installer for your system from this repository and install it.
-2. Open the program and create the administrator account.
+2. Create the administrator account:
+   - Windows and macOS: the app asks you to when you open it.
+   - Linux `.run`: the installer already created it. Read the sign-in details with `sudo /opt/raubot-lm/rlm-cli.sh user first-run` (shown only once, so save them), then open `http://127.0.0.1:3456/` in a browser on that computer.
+   - Compute-only node: no account; pair it and work from the controller (see [Cluster](https://raubotlm.com/wiki/cluster/)).
 3. Install a model from Models → Download.
 4. Go to Chat, pick the model and start.
 
 ### What your computer needs
 
-- Windows 10 or 11 (64-bit), macOS (Apple Silicon) or Linux (x86_64).
-- A graphics card with Vulkan (AMD, NVIDIA or Intel); 8 GB of video memory or more.
+- Windows 10 or 11 (64-bit), macOS (Apple Silicon) or Linux (x86_64: Ubuntu 24.04 or 26.04, Debian 13, Rocky Linux 10; older versions are not supported).
+- Graphics (Windows, Linux): a card with Vulkan (AMD, NVIDIA or Intel) and 8 GB of video memory or more.
+- Graphics (macOS): the Apple Silicon graphics (Metal); video memory is the main memory, 8 GB or more.
 
 ### Plans
 
@@ -52,6 +56,8 @@ Only GPUs that run models are counted: each dedicated graphics card is 1, a comp
 
 The Free and Team editions renew a signed license pass over the internet from time to time; only an Enterprise offline license runs fully offline.
 
+During the beta, the Free edition can use the web interface. From the official release on, Free does not include it.
+
 Administrators can do everything. An account without a role can chat, generate and run published flows. API access uses personal API tokens only, each tied to an account; administrators can revoke any user's token. AD / LDAP settings and program updates stay with administrators.
 
 What each role may do is listed in [Editions and roles](https://raubotlm.com/wiki/editions-and-roles/).
@@ -69,6 +75,7 @@ Questions and problems about the program **and** the engines all go to [the issu
 Trials get the same as the plan being tried.
 
 - Business hours are Monday to Friday, 09:00–18:00 Taiwan time (UTC+8), excluding Taiwanese public holidays and official work-suspension days such as typhoons.
+- Requests received after 18:00 (UTC+8), or on a non-business day, count as received on the next business day.
 - "Next business day" means a first reply before the end of the business day after we receive your request.
 - These are times for a first reply, not for a fix. Only the latest version is supported.
 - Planned leave is announced 14 days ahead, and response times move accordingly.
@@ -99,14 +106,18 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 安裝檔尚未開放下載。開放之後：
 
 1. 從這個 repo 下載你系統的安裝檔並安裝。
-2. 開啟程式，建立管理者帳號。
+2. 建立管理者帳號：
+   - Windows、macOS：開啟程式就會請你建立。
+   - Linux `.run`：安裝時已自動建立。用 `sudo /opt/raubot-lm/rlm-cli.sh user first-run` 讀取登入資料（只能看一次，請馬上存好），再在那台電腦用瀏覽器開 `http://127.0.0.1:3456/`。
+   - 純運算節點：不建帳號，配對後從主控操作（見[叢集](https://raubotlm.com/zh-tw/wiki/cluster/)）。
 3. 到「模型 → 下載模型」安裝一個模型。
 4. 到「聊天」選模型，開始對話。
 
 ### 需要什麼電腦
 
-- Windows 10 或 11（64 位元）、macOS（Apple Silicon）或 Linux（x86_64）。
-- 支援 Vulkan 的顯示卡（AMD、NVIDIA、Intel），顯示記憶體 8 GB 起。
+- Windows 10 或 11（64 位元）、macOS（Apple Silicon）或 Linux（x86_64；支援 Ubuntu 24.04／26.04、Debian 13、Rocky Linux 10，更舊的版本不支援）。
+- 顯示卡（Windows、Linux）：支援 Vulkan 的顯示卡（AMD、NVIDIA、Intel），顯示記憶體 8 GB 起。
+- 顯示卡（macOS）：用 Apple Silicon 內建的顯示晶片（Metal）；顯示記憶體就是主記憶體，8 GB 起。
 
 ### 版本
 
@@ -131,6 +142,8 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 
 免費版與 Team 版需要定期連網換發簽章授權通行證；只有 Enterprise 離線授權可以完全離線。
 
+Beta 期間 Free 版可用網頁介面；正式版起 Free 不含網頁介面。
+
 管理者什麼都能做。沒有任何角色的帳號可以聊天、生成內容、執行已發布的流程。API 一律使用個人 API token，每把綁定一個帳號，管理者可撤銷任何使用者的 token。AD／LDAP 設定和程式更新只有管理者能動。
 
 每個角色能做什麼，見[版本與角色](https://raubotlm.com/zh-tw/wiki/editions-and-roles/)。
@@ -148,6 +161,7 @@ Raubot LM 讓你在自己的電腦上跑 AI 模型：聊天、繪圖、影片、
 試用期間比照所試用的方案。
 
 - 工作時間是週一到週五 09:00–18:00（台灣時間，UTC+8），台灣的國定假日和停班日（例如颱風假）除外。
+- 每天 18:00（UTC+8）後收到的案件，以及非工作日收到的案件，算下一個工作日收到。
 - 「下一個工作日內」是指在收到後的下一個工作日結束前回覆第一次。
 - 以上是第一次回覆的時間，不是問題修好的時間。只支援最新版本。
 - 預定的休假會在 14 天前公告，回覆時間順延。
